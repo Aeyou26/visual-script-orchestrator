@@ -1,0 +1,17 @@
+# 打包成品与大体积二进制（使用说明与 README 入库即可）
+*.rar
+*.zip
+*.7z
+*.exe
+*.dll
+*.pyd
+
+# 文档中的编译缓存
+*.pyc
+__pycache__/
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
